@@ -25,6 +25,9 @@ This project implements a 4-bit Arithmetic Logic Unit (ALU) using Verilog HDL.
 - alu.v : ALU design
 - alu_tb.v : Testbench
 - alu.vcd : Simulation waveform
+- ## Waveform
+
+![Waveform](waveform.png)
 
 ## Author
 Pugazhenthi Siva
